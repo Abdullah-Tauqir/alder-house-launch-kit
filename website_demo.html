@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alder House | Kingston</title>
+<style>
+:root{--forest:#173D38;--beige:#D6C6A7;--cream:#F3EBDD;--sage:#A9B59C}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:#18302b;background:var(--cream)}
+header{background:var(--forest);color:var(--cream);padding:22px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.brand{font: bold 25px Georgia,serif;letter-spacing:2px}nav a{color:var(--cream);margin-left:18px;text-decoration:none}
+.hero{padding:70px 7%;background:linear-gradient(90deg,rgba(23,61,56,.96),rgba(23,61,56,.78)),#345d51;color:white}
+.hero h1{font:48px Georgia,serif;max-width:700px;margin:0 0 15px}.hero p{font-size:18px;max-width:650px;line-height:1.5}
+.wrap{max-width:1100px;margin:auto;padding:35px 7%}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.card{background:white;padding:20px;border-top:5px solid var(--sage);border-radius:8px}.formbox{background:white;padding:26px;border-radius:12px;max-width:620px}
+label{display:block;font-weight:bold;margin:13px 0 5px}input,select,textarea{width:100%;padding:12px;border:1px solid #aaa;border-radius:5px;font:inherit}
+button{background:var(--forest);color:white;border:0;padding:13px 22px;border-radius:6px;font-weight:bold;margin-top:16px;cursor:pointer}
+.note{font-size:13px;color:#465650}.success{color:#14643d;font-weight:bold}
+footer{background:var(--forest);color:white;padding:24px 7%;margin-top:35px}
+</style></head><body>
+<header><div class="brand">ALDER HOUSE <small style="font:12px Arial;letter-spacing:4px">KINGSTON</small></div><nav><a href="#homes">Homes</a><a href="#amenities">Amenities</a><a href="#register">Register</a></nav></header>
+<section class="hero"><h1>Room to live. Space to belong.</h1><p>Discover studio, one-bedroom and two-bedroom rental homes at 2314 Princess Street in Kingston’s west end.</p><p><b>Rents have not yet been set.</b></p></section>
+<section class="wrap" id="homes"><h2>Find your space</h2><div class="cards">
+<div class="card"><h3>Studio</h3><b>64 homes</b><p>453–517 sq. ft.</p></div>
+<div class="card"><h3>One bedroom</h3><b>140 homes</b><p>571–1,033 sq. ft. Some with a den.</p></div>
+<div class="card"><h3>Two bedroom</h3><b>98 homes</b><p>769–1,121 sq. ft.</p></div></div></section>
+<section class="wrap" id="amenities"><h2>Everyday amenities</h2><div class="cards">
+<div class="card"><h3>At home</h3><p>In-suite laundry and a heat pump in every home.</p></div>
+<div class="card"><h3>Wellness & outdoors</h3><p>Fitness centre, rooftop terrace, landscaped grounds and outdoor pet area.</p></div>
+<div class="card"><h3>Connect & gather</h3><p>Co-working lounge, private dining room, wet bar and speakeasy lounge.</p></div>
+<div class="card"><h3>Getting around</h3><p>Underground and surface parking, secure bike storage and keyless entry. Kingston Transit runs along Princess Street.</p></div>
+</div></section>
+<section class="wrap" id="register"><div class="formbox"><h2>Register your interest</h2><p>Share your details to express interest in Alder House. This demo stores submissions only in this browser session and does not send them anywhere.</p>
+<form id="interest"><label for="name">Full name *</label><input id="name" required>
+<label for="email">Email address *</label><input id="email" type="email" required>
+<label for="phone">Phone (optional)</label><input id="phone" type="tel">
+<label for="unit">Preferred home type *</label><select id="unit" required><option value="">Select one</option><option>Studio</option><option>One bedroom</option><option>Two bedroom</option><option>Not sure yet</option></select>
+<label for="message">Message (optional)</label><textarea id="message" rows="3"></textarea>
+<button type="submit">Submit interest</button><p class="note">* Required. Please do not enter real personal information in this hackathon demo.</p><p id="result" aria-live="polite"></p></form></div></section>
+<footer><b>ALDER HOUSE | KINGSTON</b><p>2314 Princess Street, Kingston, ON K7M 3G1</p><p class="note" style="color:#e8e1d4">Concept demonstration only. Not official Patry marketing.</p></footer>
+<script>
+document.getElementById('interest').addEventListener('submit',function(e){e.preventDefault();
+const name=document.getElementById('name').value.trim(),email=document.getElementById('email').value.trim(),unit=document.getElementById('unit').value;
+if(!name||!email||!unit){document.getElementById('result').textContent='Please complete all required fields.';return;}
+document.getElementById('result').className='success';
+document.getElementById('result').textContent='Thank you, '+name+'. Your demo registration has been recorded on this page only.';
+this.reset();});
+</script></body></html>

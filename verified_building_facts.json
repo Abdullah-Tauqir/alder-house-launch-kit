@@ -1,0 +1,75 @@
+{
+  "address": "2314 Princess Street, Kingston, ON K7M 3G1",
+  "location_note": "Kingston west end",
+  "building": {
+    "storeys": 6,
+    "apartments": 302
+  },
+  "unit_mix": [
+    {
+      "type": "Studio",
+      "homes": 64,
+      "size_range_sq_ft": "453–517"
+    },
+    {
+      "type": "One bedroom",
+      "homes": 140,
+      "size_range_sq_ft": "571–1,033",
+      "note": "Some with a den"
+    },
+    {
+      "type": "Two bedroom",
+      "homes": 98,
+      "size_range_sq_ft": "769–1,121"
+    }
+  ],
+  "rents": "Not set yet",
+  "in_every_home": [
+    "In-suite laundry",
+    "Heat pump"
+  ],
+  "club_house": [
+    "Private dining room",
+    "Wet bar",
+    "Speakeasy lounge",
+    "Pool right outside"
+  ],
+  "other_amenities": [
+    "Rooftop terrace",
+    "Fitness centre",
+    "Co-working lounge",
+    "Landscaped grounds",
+    "Outdoor pet area"
+  ],
+  "parking_and_entry": [
+    "Underground parking",
+    "Surface parking",
+    "Secure bike storage",
+    "Keyless entry"
+  ],
+  "pets": "Pet-friendly; full pet policy not supplied",
+  "nearby_by_car": [
+    {
+      "destination": "Kingston Centre and VIA Rail station",
+      "minutes": 4
+    },
+    {
+      "destination": "Downtown",
+      "minutes": 8
+    },
+    {
+      "destination": "Queen’s University and Kingston General Hospital",
+      "minutes": 10
+    },
+    {
+      "destination": "Lake Ontario waterfront",
+      "minutes": 12
+    }
+  ],
+  "transit": "Kingston Transit runs along Princess Street",
+  "concept_contact": {
+    "email": "leasing@example.com",
+    "phone": "613-555-0142",
+    "note": "Both contact details are made up and supplied for design use only"
+  }
+}

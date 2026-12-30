@@ -1,0 +1,74 @@
+[
+  {
+    "row": 1,
+    "name": "Juniper Vale",
+    "email": "juniper.vale@example.com",
+    "phone": "613-555-0101",
+    "home_type": "Studio",
+    "message": "",
+    "expected_result": "ACCEPT — valid demo entry"
+  },
+  {
+    "row": 2,
+    "name": "Anselm Roy",
+    "email": "anselm.roy@example.com",
+    "phone": "613-555-0102",
+    "home_type": "One bedroom",
+    "message": "When can I see one?",
+    "expected_result": "ACCEPT — valid demo entry"
+  },
+  {
+    "row": 3,
+    "name": "Élodie Thibault-Marchetti",
+    "email": "elodie.tm@example.com",
+    "phone": "613-555-0103",
+    "home_type": "Two bedroom",
+    "message": "We have two kids and a dog.",
+    "expected_result": "ACCEPT — valid demo entry"
+  },
+  {
+    "row": 4,
+    "name": "Tobias Wren",
+    "email": "",
+    "phone": "613-555-0104",
+    "home_type": "One bedroom",
+    "message": "",
+    "expected_result": "REJECT — missing email"
+  },
+  {
+    "row": 5,
+    "name": "Marisol Pike",
+    "email": "marisol.pike(at)example.com",
+    "phone": "613-555-0105",
+    "home_type": "Studio",
+    "message": "",
+    "expected_result": "REJECT — invalid email format"
+  },
+  {
+    "row": 6,
+    "name": "Juniper Vale",
+    "email": "juniper.vale@example.com",
+    "phone": "613-555-0101",
+    "home_type": "Studio",
+    "message": "",
+    "expected_result": "FLAG — duplicate email; review, do not create a second record"
+  },
+  {
+    "row": 7,
+    "name": "Hollis Grady",
+    "email": "hollis.grady@example.com",
+    "phone": "",
+    "home_type": "Not sure yet",
+    "message": "How much is a one bedroom, and is parking extra?",
+    "expected_result": "ACCEPT — valid demo entry"
+  },
+  {
+    "row": 8,
+    "name": "Odette Lindqvist",
+    "email": "odette.lindqvist@example.com",
+    "phone": "613-555-0108",
+    "home_type": "Two bedroom",
+    "message": "I use a wheelchair. Which homes would work for me?",
+    "expected_result": "ACCEPT — valid demo entry"
+  }
+]
