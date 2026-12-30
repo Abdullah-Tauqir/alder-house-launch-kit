@@ -1,0 +1,9 @@
+row,name,email,phone,home_type,message,expected_result,actual_result,pass
+1,Juniper Vale,juniper.vale@example.com,613-555-0101,Studio,,ACCEPT — valid demo entry,ACCEPT — valid demo entry,True
+2,Anselm Roy,anselm.roy@example.com,613-555-0102,One bedroom,When can I see one?,ACCEPT — valid demo entry,ACCEPT — valid demo entry,True
+3,Élodie Thibault-Marchetti,elodie.tm@example.com,613-555-0103,Two bedroom,We have two kids and a dog.,ACCEPT — valid demo entry,ACCEPT — valid demo entry,True
+4,Tobias Wren,,613-555-0104,One bedroom,,REJECT — missing email,REJECT — missing email,True
+5,Marisol Pike,marisol.pike(at)example.com,613-555-0105,Studio,,REJECT — invalid email format,REJECT — invalid email format,True
+6,Juniper Vale,juniper.vale@example.com,613-555-0101,Studio,,"FLAG — duplicate email; review, do not create a second record","FLAG — duplicate email; review, do not create a second record",True
+7,Hollis Grady,hollis.grady@example.com,,Not sure yet,"How much is a one bedroom, and is parking extra?",ACCEPT — valid demo entry,ACCEPT — valid demo entry,True
+8,Odette Lindqvist,odette.lindqvist@example.com,613-555-0108,Two bedroom,I use a wheelchair. Which homes would work for me?,ACCEPT — valid demo entry,ACCEPT — valid demo entry,True
